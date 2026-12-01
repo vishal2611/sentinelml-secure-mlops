@@ -1,5 +1,6 @@
 # Data
 data/raw/*
+!data/raw/*.dvc
 data/processed/*
 data/sample/*
 

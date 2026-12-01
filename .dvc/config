@@ -1,0 +1,4 @@
+[core]
+    remote = sentinelml-storage
+['remote "sentinelml-storage"']
+    url = s3://sentinelml-creditcard-data-vishal-2026/dvcstore
